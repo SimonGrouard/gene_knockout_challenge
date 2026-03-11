@@ -1,0 +1,48 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.4.0
+    hooks:
+      - id: trailing-whitespace
+        name: Trim trailing whitespace
+      - id: end-of-file-fixer
+        name: Fix end of files
+        exclude: \.ipynb$
+  - repo: https://github.com/pre-commit/mirrors-prettier
+    rev: v3.0.3
+    hooks:
+      - id: prettier
+        name: Format yaml files using `prettier`
+        files: \.(yml|yaml|json|md)$
+  - repo: local
+    hooks:
+      # Linter
+      - id: ruff-linter
+        name: Lint with `ruff`
+        language: system
+        types: [python]
+        require_serial: true
+        entry: poetry run ruff check
+        args: [--fix]
+        files: \.py$
+      # Formatter
+      - id: ruff-format
+        name: Format with `ruff`
+        language: system
+        types: [python]
+        require_serial: true
+        entry: poetry run ruff format
+        files: \.py$
+      # Type checker
+      - id: mypy
+        name: Test typing with `mypy`
+        language: system
+        types: [python]
+        require_serial: true
+        entry: poetry run mypy
+        files: \.py$
+      # Pytest
+      - id: pytest
+        name: Run Pytest on staged files
+        entry: pytest
+        language: system
+        files: ^tests/.*\.py$

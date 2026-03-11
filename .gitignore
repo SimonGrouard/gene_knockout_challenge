@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+dask-worker-space/
+
+# Virtual envs
+venv/
+env/
+.venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+.vscode/
+
+# Logs, notebook checkpoints
+*.log
+logs/
+.ipynb_checkpoints
+
+# Environment variables
+.env
