@@ -29,7 +29,7 @@ source .venv/bin/activate
 
 The curated dataset is the property of Helical AI.
 
-After downloading the curated dataset at the `insert/a/path/counts_combined_filtered_BA4_sALS_PN.h5ad` path, change the `ALS_CURATED_DIR` global constant defined in `~/gene_knockout_challenge/src/gene_knockout_challenge/data/io/utils.py`, by adding the same `/insert/a/path/`.
+After downloading the curated dataset at the `insert/a/path/counts_combined_filtered_BA4_sALS_PN.h5ad` path, change the `ALS_CURATED_DIR` global constant defined in `~/gene_knockout_challenge/src/gene_knockout_challenge/data/data_analysis/utils.py`, by adding the same `/insert/a/path/`.
 
 More information about the dataset can be found on the [NCBI website](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE174332).
 
